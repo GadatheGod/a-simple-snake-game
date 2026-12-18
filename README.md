@@ -2,7 +2,7 @@
 
 A classic snake game written in **Rust** with **[macroquad](https://macroquad.rs)** — built with [Craft Anything](https://craftanything.ai) and **Qwen4**.
 
-![Snake game screenshot](docs/screenshot.png)
+![Snake game screenshot](docs/Screenshot%20From%202026-12-18%2022-41-23.png)
 
 | | |
 |---|---|
@@ -72,7 +72,7 @@ app/
 ├── src/main.rs       # the whole game: logic, rendering, self-test, PNG writer
 ├── MECHANICS.md      # mechanics sheet (grid, speed, rules, controls)
 └── mechanics.json    # machine-readable mechanics values
-docs/screenshot.png   # in-game screenshot
+docs/Screenshot From 2026-12-18 22-41-23.png   # in-game screenshot
 ```
 
 The game is a single ~600-line Rust file — including a dependency-free PNG
