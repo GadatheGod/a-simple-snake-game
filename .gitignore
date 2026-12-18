@@ -1,0 +1,24 @@
+# --- Craft Anything tool metadata (local only) ---
+/craft.json
+/feed.json
+/transcript.json
+/usage.json
+/build-activity.log
+/investigation.cany/
+/inbox/
+/pinned/
+/reference/
+/capture/
+/checks/
+
+# --- Build artifacts ---
+app/target/
+
+# --- Sandbox-specific build infrastructure (local only) ---
+app/.cargo-home/
+app/.rustup-home/
+app/sysroot/
+app/stubs/
+app/vendor/
+app/.cargo/
+app/shots/

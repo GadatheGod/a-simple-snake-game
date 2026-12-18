@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "values": [
+    {"name": "board width", "group": "grid", "value": 20, "unit": "cells", "estimated": true},
+    {"name": "board height", "group": "grid", "value": 20, "unit": "cells", "estimated": true},
+    {"name": "cell size", "group": "grid", "value": 32, "unit": "px", "estimated": true},
+    {"name": "step interval", "group": "movement", "value": 0.125, "unit": "s/cell", "estimated": true},
+    {"name": "move speed", "group": "movement", "value": 8, "unit": "cells/s", "estimated": true},
+    {"name": "can reverse into self", "group": "controls", "value": false, "estimated": true},
+    {"name": "score per food", "group": "scoring", "value": 1, "unit": "points", "estimated": true},
+    {"name": "growth per food", "group": "scoring", "value": 1, "unit": "cells", "estimated": true},
+    {"name": "wall collision", "group": "rules", "value": "game over", "estimated": true},
+    {"name": "self collision", "group": "rules", "value": "game over", "estimated": true},
+    {"name": "win condition", "group": "rules", "value": "snake fills the 20x20 board", "estimated": true},
+    {"name": "controls", "group": "controls", "value": "arrows or WASD, SPACE to restart", "estimated": true}
+  ]
+}

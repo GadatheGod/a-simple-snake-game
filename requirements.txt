@@ -1,0 +1,21 @@
+# Snake game — build & run requirements
+# This is a Rust project, so crate dependencies live in app/Cargo.toml;
+# this file lists everything you need installed to build and run it.
+
+# --- Toolchain ---
+rust >= 1.70            # rustc + cargo (install via rustup: https://rustup.rs)
+cc                      # C compiler (gcc or clang) — needed for build scripts and linking
+
+# --- Runtime (Linux) ---
+# X11 or Wayland        # display server for the game window
+# OpenGL drivers        # macroquad/miniquad render via OpenGL (prefer Wayland when WAYLAND_DISPLAY is set)
+
+# --- Crates (exact versions pinned in app/Cargo.lock) ---
+macroquad == 0.4.16
+miniquad == 0.4.11
+
+# --- Optional (sandbox-only extras, not needed on a normal machine) ---
+# The Craft Anything Flatpak sandbox ships without a C toolchain, so the
+# project includes stubs/ (a cc stand-in), sysroot/ (C runtime files) and
+# vendor/ (offline crate copies) wired up via app/.cargo/config.toml.
+# None of that is required for a standard `cargo run`.
